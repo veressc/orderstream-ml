@@ -1,0 +1,31 @@
+# Local runs and generated data
+artifacts/
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Private local settings
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

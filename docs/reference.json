@@ -1,0 +1,119 @@
+{
+  "snapshot": "run-23c43572342c4e9083fa3aea38082d36",
+  "source": "synthetic",
+  "seed": 42,
+  "requested_orders": 1000000,
+  "quality": {
+    "raw_events": 1020000,
+    "duplicate_events": 20000,
+    "invalid_orders": 19067,
+    "clean_orders": 980933,
+    "gap_orders": 196186,
+    "shards": 40
+  },
+  "features": [
+    "distance_km",
+    "backlog_hours",
+    "items",
+    "promised_hours",
+    "evening",
+    "weekend"
+  ],
+  "model": {
+    "weights": [
+      0.00730611602743356,
+      0.16133210705439371,
+      0.09451837980892193,
+      -0.16478799107194722,
+      0.593669496326506,
+      0.8869890048632592
+    ],
+    "bias": 0.9976815612361656
+  },
+  "train_rows": 539513,
+  "missed_delay_cost": 4,
+  "threshold": 0.2,
+  "validation": {
+    "rows": 122617,
+    "confusion": {
+      "tp": 22951,
+      "fp": 16060,
+      "tn": 79488,
+      "fn": 4118
+    },
+    "precision": 0.58832,
+    "recall": 0.84787,
+    "f1": 0.69464,
+    "cost_per_1000": 265.314
+  },
+  "baseline_rule": "promised_hours == 24",
+  "test": {
+    "model": {
+      "rows": 122617,
+      "confusion": {
+        "tp": 24838,
+        "fp": 17515,
+        "tn": 76169,
+        "fn": 4095
+      },
+      "precision": 0.58645,
+      "recall": 0.85847,
+      "f1": 0.69685,
+      "cost_per_1000": 276.43
+    },
+    "baseline": {
+      "rows": 122617,
+      "confusion": {
+        "tp": 17838,
+        "fp": 6694,
+        "tn": 86990,
+        "fn": 11095
+      },
+      "precision": 0.72713,
+      "recall": 0.61653,
+      "f1": 0.66728,
+      "cost_per_1000": 416.533
+    }
+  },
+  "agent_examples": [
+    {
+      "order_id": 941893,
+      "dry_run": true,
+      "tools": [
+        "lookup_order",
+        "verify_order",
+        "score_risk",
+        "draft_handoff"
+      ],
+      "risk": 0.997307,
+      "threshold": 0.2,
+      "action": "review",
+      "draft": {
+        "queue": "dispatch_manager",
+        "order_id": 941893,
+        "reason": "Predicted risk meets the review threshold. Check carrier capacity.",
+        "facts": {
+          "distance_km": 599,
+          "backlog_hours": 14,
+          "items": 8,
+          "promised_hours": 24,
+          "evening": 1,
+          "weekend": 1
+        },
+        "sent": false
+      }
+    },
+    {
+      "order_id": 884827,
+      "dry_run": true,
+      "tools": [
+        "lookup_order",
+        "verify_order",
+        "score_risk"
+      ],
+      "risk": 2.1e-05,
+      "threshold": 0.2,
+      "action": "monitor"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="244" viewBox="0 0 1040 244" role="img" aria-labelledby="heading summary">
+  <title id="heading">OrderStream</title>
+  <desc id="summary">Order events to Clean partitions to Risk model to Review policy</desc>
+  <rect width="1040" height="244" fill="#101c2d" rx="18"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="40" y="46" font-family="Consolas,monospace" font-size="16" letter-spacing="2" fill="#63e1c0">01 / 03  ·  DATA ENGINEERING &amp; ML</text>
+    <text x="38" y="106" fill="#f3f8ff" font-weight="700" font-size="54">OrderStream</text>
+    <rect x="701" y="94" width="7" height="14" rx="3" fill="#63e1c0" opacity="0.23"/>
+    <rect x="713" y="79" width="7" height="29" rx="3" fill="#63e1c0" opacity="0.26"/>
+    <rect x="725" y="64" width="7" height="44" rx="3" fill="#63e1c0" opacity="0.29"/>
+    <rect x="737" y="49" width="7" height="59" rx="3" fill="#63e1c0" opacity="0.32"/>
+    <rect x="749" y="34" width="7" height="74" rx="3" fill="#63e1c0" opacity="0.35"/>
+    <rect x="761" y="84" width="7" height="24" rx="3" fill="#63e1c0" opacity="0.38"/>
+    <rect x="773" y="69" width="7" height="39" rx="3" fill="#63e1c0" opacity="0.41"/>
+    <rect x="785" y="54" width="7" height="54" rx="3" fill="#63e1c0" opacity="0.45"/>
+    <rect x="797" y="39" width="7" height="69" rx="3" fill="#63e1c0" opacity="0.48"/>
+    <rect x="809" y="89" width="7" height="19" rx="3" fill="#63e1c0" opacity="0.51"/>
+    <rect x="821" y="74" width="7" height="34" rx="3" fill="#63e1c0" opacity="0.54"/>
+    <rect x="833" y="59" width="7" height="49" rx="3" fill="#63e1c0" opacity="0.57"/>
+    <rect x="845" y="44" width="7" height="64" rx="3" fill="#63e1c0" opacity="0.60"/>
+    <rect x="857" y="94" width="7" height="14" rx="3" fill="#63e1c0" opacity="0.63"/>
+    <rect x="869" y="79" width="7" height="29" rx="3" fill="#63e1c0" opacity="0.66"/>
+    <rect x="881" y="64" width="7" height="44" rx="3" fill="#63e1c0" opacity="0.69"/>
+    <rect x="893" y="49" width="7" height="59" rx="3" fill="#63e1c0" opacity="0.72"/>
+    <rect x="905" y="34" width="7" height="74" rx="3" fill="#63e1c0" opacity="0.75"/>
+    <rect x="917" y="84" width="7" height="24" rx="3" fill="#63e1c0" opacity="0.79"/>
+    <rect x="929" y="69" width="7" height="39" rx="3" fill="#63e1c0" opacity="0.82"/>
+    <rect x="941" y="54" width="7" height="54" rx="3" fill="#63e1c0" opacity="0.85"/>
+    <rect x="953" y="39" width="7" height="69" rx="3" fill="#63e1c0" opacity="0.88"/>
+    <rect x="965" y="89" width="7" height="19" rx="3" fill="#63e1c0" opacity="0.91"/>
+    <rect x="977" y="74" width="7" height="34" rx="3" fill="#63e1c0" opacity="0.94"/>
+    <rect x="989" y="59" width="7" height="49" rx="3" fill="#63e1c0" opacity="0.97"/>
+    <path d="M45 145 H987" stroke="#516174" stroke-width="2"/>
+    <g transform="translate(40,145)">
+      <circle cx="6" cy="0" r="7" fill="#63e1c0"/>
+      <text y="40" font-weight="600" font-size="23" fill="#f3f8ff">Order events</text>
+      <text y="70" font-size="19" fill="#c6d3e2">40 days</text>
+    </g>
+    <g transform="translate(288,145)">
+      <circle cx="6" cy="0" r="7" fill="#63e1c0"/>
+      <text y="40" font-weight="600" font-size="23" fill="#f3f8ff">Clean partitions</text>
+      <text y="70" font-size="19" fill="#c6d3e2">SQL / Parquet</text>
+    </g>
+    <g transform="translate(536,145)">
+      <circle cx="6" cy="0" r="7" fill="#63e1c0"/>
+      <text y="40" font-weight="600" font-size="23" fill="#f3f8ff">Risk model</text>
+      <text y="70" font-size="19" fill="#c6d3e2">SGD / log loss</text>
+    </g>
+    <g transform="translate(784,145)">
+      <circle cx="6" cy="0" r="7" fill="#63e1c0"/>
+      <text y="40" font-weight="600" font-size="23" fill="#f3f8ff">Review policy</text>
+      <text y="70" font-size="19" fill="#c6d3e2">Dry run</text>
+    </g>
+  </g>
+</svg>
